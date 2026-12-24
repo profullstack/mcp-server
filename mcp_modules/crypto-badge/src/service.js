@@ -63,6 +63,15 @@ const BADGE_PRESETS = {
     },
     altText: 'USDC Payment',
   },
+  nano: {
+    badgeParams: {
+      ticker: 'xno',
+      rightText: 'nano',
+      rightColor: '#209ce9',
+      icon: 'nano',
+    },
+    altText: 'Nano Payment',
+  },
   donation: {
     badgeParams: {
       leftText: 'donate',

@@ -364,7 +364,7 @@ export async function toolInfoHandler(c) {
         type: 'string',
         description: 'Preset configuration name (for generate-preset action)',
         required: false,
-        enum: ['bitcoin', 'ethereum', 'solana', 'usdc', 'donation', 'support', 'multiCrypto'],
+        enum: ['bitcoin', 'ethereum', 'solana', 'usdc', 'nano', 'donation', 'support', 'multiCrypto'],
       },
       cryptos: {
         type: 'array',

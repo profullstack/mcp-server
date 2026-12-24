@@ -197,6 +197,11 @@ export const metadata = {
       example: { preset: 'usdc', baseUrl: 'https://paybadge.profullstack.com' },
     },
     {
+      name: 'nano',
+      description: 'Nano (XNO) payment badge with blue branding',
+      example: { preset: 'nano', baseUrl: 'https://paybadge.profullstack.com' },
+    },
+    {
       name: 'donation',
       description: 'Generic donation badge',
       example: { preset: 'donation', baseUrl: 'https://paybadge.profullstack.com' },

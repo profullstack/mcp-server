@@ -199,6 +199,18 @@ describe('Crypto Badge Service', () => {
       expect(result.badgeUrl).to.include('rightText=USDC');
     });
 
+    it('should generate Nano preset badge', () => {
+      const result = cryptoBadgeService.generatePresetBadge({
+        baseUrl: mockBaseUrl,
+        preset: 'nano',
+      });
+
+      expect(result.markdown).to.include('Nano Payment');
+      expect(result.badgeUrl).to.include('ticker=xno');
+      expect(result.badgeUrl).to.include('rightColor=%23209ce9');
+      expect(result.badgeUrl).to.include('rightText=nano');
+    });
+
     it('should generate donation preset badge', () => {
       const result = cryptoBadgeService.generatePresetBadge({
         baseUrl: mockBaseUrl,

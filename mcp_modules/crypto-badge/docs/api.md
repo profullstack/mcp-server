@@ -117,6 +117,7 @@ Generate badge using preset configuration.
 - `ethereum`: Ethereum payment badge with blue branding
 - `solana`: Solana payment badge with green branding
 - `usdc`: USDC payment badge with blue branding
+- `nano`: Nano (XNO) payment badge with blue branding
 - `donation`: Generic donation badge
 - `support`: Project support badge
 - `multiCrypto`: Multi-cryptocurrency payment badge
@@ -382,6 +383,12 @@ Common error responses:
 - **Ticker**: usdc
 - **Colors**: Blue (#2775ca)
 - **Default Text**: "usdc"
+
+### Nano
+
+- **Ticker**: xno
+- **Colors**: Blue (#209ce9)
+- **Default Text**: "nano"
 
 ### Generic Presets
 
